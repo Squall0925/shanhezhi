@@ -1,0 +1,37 @@
+{
+  "version": "57983e34ac92",
+  "firstScreenBytes": 1520776,
+  "firstScreenFiles": [
+    "assets/app-Dd5gl6eZ.js",
+    "assets/index-CeWjHwVQ.css",
+    "assets/index-CiAJmkjx.js",
+    "assets/three-BDssNy-v.js",
+    "data/china.topo.json",
+    "data/landmarks.json",
+    "data/rivers.json",
+    "data/terrain.json",
+    "data/terrain.webp",
+    "index.html"
+  ],
+  "lazyChunkBytes": 555595,
+  "lazyChunks": [
+    "assets/landmarkStage-CQOFVoMR.css",
+    "assets/landmarkStage-Cy-COO1n.js",
+    "assets/quiz-CH1lfnmX.js",
+    "assets/v5Grottoes-iMm398Ov.js",
+    "assets/v5Heritage-ByduDEPL.js",
+    "assets/v5Imperial-BrKeoCyb.js",
+    "assets/v5Kit--K55xsz4.js",
+    "assets/v5Modern-BjtMxhkP.js"
+  ],
+  "lazyModelBytes": 3558812,
+  "lazyModels": [
+    "models/leshan-buddha.glb",
+    "models/longmen-buddha.glb",
+    "models/yungang-buddha.glb"
+  ],
+  "photoLandmarks": 110,
+  "photoCount": 237,
+  "photoBytes": 11677040,
+  "totalBytes": 17466396
+}

@@ -1,10 +1,10 @@
 /* 山河志 离线缓存 service worker —— 由 scripts/postbuild.mjs 自动生成，请勿手改 */
-const VERSION = '0278f52ff133';
+const VERSION = '57983e34ac92';
 const CACHE = 'shanhezhi-' + VERSION;
 // 按需资源单独一个缓存：文件名带内容哈希或按地标 id 命名，核心版本更新时不必重新下载
 const LAZY = 'shanhezhi-lazy-v2';
-const isLazy = (p) => /\/photos\/[^/]+\.webp$/.test(p) || /\/data\/photos\.json$/.test(p) || /\/assets\/(landmark|stageScene|quiz|ancient|modern|mini)[\w.]*-/.test(p);
-const ASSETS = ["./","assets/app-DxVXZlE9.js","assets/index-C9J7J6pv.js","assets/index-CeWjHwVQ.css","assets/three-Dc3tt9J3.js","data/china.topo.json","data/landmarks.json","data/rivers.json","data/terrain.json","data/terrain.webp","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","icons/icon-maskable-512.png","icons/icon.svg","manifest.webmanifest"];
+const isLazy = (p) => /\/photos\/[^/]+\.webp$/.test(p) || /\/data\/photos\.json$/.test(p) || /\/assets\/(landmark|stageScene|quiz|ancient|modern|mini|v5)[\w.]*-/.test(p) || /\/models\/[^/]+\.glb$/.test(p);
+const ASSETS = ["./","assets/app-Dd5gl6eZ.js","assets/index-CeWjHwVQ.css","assets/index-CiAJmkjx.js","assets/three-BDssNy-v.js","data/china.topo.json","data/landmarks.json","data/rivers.json","data/terrain.json","data/terrain.webp","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","icons/icon-maskable-512.png","icons/icon.svg","manifest.webmanifest"];
 // 实景照片、照片索引、地标 3D 近景等懒加载资源不在此列：首次用到时由下方 fetch 处理函数写入运行时缓存
 
 self.addEventListener('install', (event) => {
